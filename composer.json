@@ -1,0 +1,38 @@
+{
+    "name": "sharpapi/php-content-address-detector",
+    "description": "Detect addresses in text using AI - extracts and validates postal addresses",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "sharpapi",
+        "content-marketing",
+        "php",
+        "ai",
+        "api",
+        "content",
+        "address"
+    ],
+    "homepage": "https://sharpapi.com/",
+    "authors": [
+        {
+            "name": "A2Z WEB LTD",
+            "homepage": "https://sharpapi.com/"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "sharpapi/php-core": "^1.4.0",
+        "guzzlehttp/guzzle": "^7.0|^7.9|^7.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "SharpAPI\\ContentAddress\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "support": {
+        "source": "https://github.com/sharpapi/php-content-address-detector",
+        "issues": "https://github.com/sharpapi/php-content-address-detector/issues"
+    }
+}
