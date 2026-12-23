@@ -104,6 +104,20 @@ try {
 ```
 ---
 
+## Links
+
+Learn more about the [Address Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/address-detector) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Spam Detector API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/spam-detector)
+- [Web Scraping API](https://sharpapi.com/en/catalog/utility/web-scraping-api)
+- [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
